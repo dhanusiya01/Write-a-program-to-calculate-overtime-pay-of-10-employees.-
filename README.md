@@ -17,3 +17,10 @@ Output:
 enter working hours of emp 2 :
 48
 over time pay of emp 2 is 96
+enter working hours of emp 3 :
+54
+over time pay of emp 3 is 168
+enter working hours of emp 4 :
+43
+over time pay of emp 4 is 36
+enter working hours of emp 5 :
